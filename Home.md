@@ -7,6 +7,7 @@ This is meant to be a collection of information to get myself and anyone else in
 ## General Topics:
 
 * Software Platforms
+* Home Assistant installation
 * Hubs and Routers 
 * Signal protocols (WiFi, Zigbee, Z-wave, Thread)
 * Automation examples
